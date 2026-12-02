@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="710" viewBox="0 0 1700 710" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="1700" height="710" fill="#f8fafc"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect x="30" y="18" width="1640" height="58" rx="8" fill="#0f172a"/>
+  <text x="850" y="42" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">SIGMAVITAL (SGA) — ARQUITECTURA DE DESPLIEGUE Y COMPONENTES AJUSTADA (VARIANTE B)</text>
+  <text x="850" y="63" text-anchor="middle" fill="#cbd5e1" font-size="12">120 Usuarios Totales · 30 Concurrentes · 2 Sedes (Base Norte / Base Sur) · SLA &gt;= 99,5 % · @MAET211 (G3-P2 B3)</text>
+
+  <g id="n_cli">
+    <rect x="30" y="170" width="270" height="255" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.8"/>
+    <rect x="30" y="170" width="270" height="32" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.4"/>
+    <text x="165" y="190" text-anchor="middle" fill="#0f172a" font-size="11.5" font-weight="700">&lt;&lt;device&gt;&gt; Nodo_Cliente_WebMovil</text>
+    <text x="42" y="222" fill="#1e293b" font-size="10.8">2 Sedes: Base Norte + Base Sur</text>
+    <text x="42" y="242" fill="#1e293b" font-size="10.8">- 4 Estaciones AIO (FT-HW-02: 16GB/512GB)</text>
+    <text x="42" y="262" fill="#1e293b" font-size="10.8">- Tabletas/Móviles campo (BYOD IPS)</text>
+    <text x="42" y="282" fill="#1e293b" font-size="10.8">- SPA React 18 / Chrome / Edge HTML5</text>
+    <line x1="42" y1="294" x2="288" y2="294" stroke="#1d4ed8" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="42" y="310" fill="#1e293b" font-size="10.8">Comp_InterfazWebMovil (P-01..P-03)</text>
+    <text x="42" y="330" fill="#1e293b" font-size="10.8">Variante B: 120 usuarios / 30 conc.</text>
+    <text x="42" y="350" fill="#1e293b" font-size="10.8">RNF-002: Cero tráfico HTTP sin cifrar</text>
+  </g>
+  <g id="n_prx">
+    <rect x="470" y="170" width="265" height="255" rx="8" fill="#f0fdf4" stroke="#15803d" stroke-width="1.8"/>
+    <rect x="470" y="170" width="265" height="32" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.4"/>
+    <text x="602.5" y="190" text-anchor="middle" fill="#0f172a" font-size="11.5" font-weight="700">&lt;&lt;server DMZ&gt;&gt; Nodo_Proxy_Reverso</text>
+    <text x="482" y="222" fill="#1e293b" font-size="10.8">Edge Ubuntu 24.04 LTS (Hostinger KVM 4)</text>
+    <text x="482" y="242" fill="#1e293b" font-size="10.8">Artefactos de Seguridad:</text>
+    <text x="482" y="262" fill="#1e293b" font-size="10.8">- Nginx Reverse Proxy (2-BSD)</text>
+    <text x="482" y="282" fill="#1e293b" font-size="10.8">- Certbot Let's Encrypt TLS 1.3</text>
+    <text x="482" y="302" fill="#1e293b" font-size="10.8">- Firewall UFW + Fail2Ban + RateLimit</text>
+    <line x1="482" y1="314" x2="723" y2="314" stroke="#15803d" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="482" y="330" fill="#1e293b" font-size="10.8">Puertos públicos: solo TCP 80 -&gt; 443</text>
+    <text x="482" y="350" fill="#1e293b" font-size="10.8">Ley 1273/2009 + RNF-006 OWASP</text>
+  </g>
+  <g id="n_app">
+    <rect x="905" y="150" width="325" height="295" rx="8" fill="#faf5ff" stroke="#7e22ce" stroke-width="1.8"/>
+    <rect x="905" y="150" width="325" height="32" rx="8" fill="#f3e8ff" stroke="#7e22ce" stroke-width="1.4"/>
+    <text x="1067.5" y="170" text-anchor="middle" fill="#0f172a" font-size="11.5" font-weight="700">&lt;&lt;vps docker&gt;&gt; Nodo_Aplicacion_Docker</text>
+    <text x="917" y="202" fill="#1e293b" font-size="10.8">Hostinger KVM 4 (4 vCPU, 16GB, 200GB NVMe)</text>
+    <text x="917" y="222" fill="#1e293b" font-size="10.8">Contenedores OCI (Docker Engine CE):</text>
+    <text x="917" y="242" fill="#1e293b" font-size="10.8">- API REST + Socket.IO (Node 20 / TS 5)</text>
+    <text x="917" y="262" fill="#1e293b" font-size="10.8">  Comp: SeguridadAcceso, NucleoEmergencias,</text>
+    <text x="917" y="282" fill="#1e293b" font-size="10.8">  FlotaPersonal, FacturacionCartera, PQRSeInf.</text>
+    <text x="917" y="302" fill="#1e293b" font-size="10.8">- Worker CronJobs (REPS / Mora / Alertas)</text>
+    <text x="917" y="322" fill="#1e293b" font-size="10.8">- Observabilidad: Prometheus (+Grafana/v1.1)</text>
+    <line x1="917" y1="334" x2="1218" y2="334" stroke="#7e22ce" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="917" y="350" fill="#1e293b" font-size="10.8">RNF-009: Despacho &lt;= 2 s (30 concurrentes)</text>
+    <text x="917" y="370" fill="#1e293b" font-size="10.8">SLA Variante B: Disponibilidad &gt;= 99,5 %</text>
+  </g>
+  <g id="n_db">
+    <rect x="1390" y="165" width="280" height="265" rx="8" fill="#fff7ed" stroke="#c2410c" stroke-width="1.8"/>
+    <rect x="1390" y="165" width="280" height="32" rx="8" fill="#ffedd5" stroke="#c2410c" stroke-width="1.4"/>
+    <text x="1530" y="185" text-anchor="middle" fill="#0f172a" font-size="11.5" font-weight="700">&lt;&lt;data node&gt;&gt; Nodo_Datos_Respaldo</text>
+    <text x="1402" y="217" fill="#1e293b" font-size="10.8">Subred Privada Docker/VPC (Sin IP pública)</text>
+    <text x="1402" y="237" fill="#1e293b" font-size="10.8">Artefactos de Datos:</text>
+    <text x="1402" y="257" fill="#1e293b" font-size="10.8">- PostgreSQL 18.x ACID (16 tablas, 22 FK)</text>
+    <text x="1402" y="277" fill="#1e293b" font-size="10.8">- Comp_PersistenciaAuditoria (JSONB 5 años)</text>
+    <text x="1402" y="297" fill="#1e293b" font-size="10.8">- Volumen SSD NVMe cifrado AES-256</text>
+    <line x1="1402" y1="309" x2="1658" y2="309" stroke="#c2410c" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="1402" y="325" fill="#1e293b" font-size="10.8">Ley 1581/2012 + Dec. 1074 + Res. 3100</text>
+    <text x="1402" y="345" fill="#1e293b" font-size="10.8">Pool: 50 conex. (30 conc. + 20 workers)</text>
+  </g>
+  <g id="n_smtp">
+    <rect x="905" y="545" width="325" height="125" rx="8" fill="#fefce8" stroke="#a16207" stroke-width="1.8"/>
+    <rect x="905" y="545" width="325" height="32" rx="8" fill="#fef9c3" stroke="#a16207" stroke-width="1.4"/>
+    <text x="1067.5" y="565" text-anchor="middle" fill="#0f172a" font-size="11.5" font-weight="700">&lt;&lt;external SaaS&gt;&gt; Servidor_Correo_SMTP</text>
+    <text x="917" y="597" fill="#1e293b" font-size="10.8">Relay SMTP Resend (FT-SW-02: &lt;= 3.000/mes)</text>
+    <text x="917" y="617" fill="#1e293b" font-size="10.8">Envío alertas vencimiento SOAT / REPS,</text>
+    <text x="917" y="637" fill="#1e293b" font-size="10.8">recuperación clave (30 min) y cobranza.</text>
+    <text x="917" y="657" fill="#1e293b" font-size="10.8">Autenticación SPF / DKIM / DMARC.</text>
+  </g>
+  <g id="n_bak">
+    <rect x="1390" y="545" width="280" height="125" rx="8" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.8"/>
+    <rect x="1390" y="545" width="280" height="32" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.4"/>
+    <text x="1530" y="565" text-anchor="middle" fill="#0f172a" font-size="11.5" font-weight="700">&lt;&lt;cloud S3&gt;&gt; Boveda_Respaldos_30d</text>
+    <text x="1402" y="597" fill="#1e293b" font-size="10.8">Backblaze B2 S3 (FT-SW-02: 1 TB cifrado)</text>
+    <text x="1402" y="617" fill="#1e293b" font-size="10.8">pg_dump diario cifrado AES-256; &gt;= 30 copias</text>
+    <text x="1402" y="637" fill="#1e293b" font-size="10.8">+ archivo histórico 5 años REPS/Auditoría.</text>
+    <text x="1402" y="657" fill="#1e293b" font-size="10.8">RPO &lt;= 24 h | RTO &lt;= 4 h (v1.0) / &lt;= 2 h (v1.1)</text>
+  </g>
+  <line x1="300" y1="295" x2="470" y2="295" stroke="#1d4ed8" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="311.85" y="273" width="146.29999999999998" height="20" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="385" y="287" text-anchor="middle" fill="#1d4ed8" font-size="10.2" font-weight="700">HTTPS / WSS (TCP 443)</text>
+  <line x1="735" y1="295" x2="905" y2="295" stroke="#15803d" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="750" y="273" width="140" height="20" rx="4" fill="#ffffff" stroke="#15803d" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="820" y="287" text-anchor="middle" fill="#15803d" font-size="10.2" font-weight="700">HTTP / WS (TCP 3000)</text>
+  <line x1="1230" y1="295" x2="1390" y2="295" stroke="#c2410c" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="1249.45" y="273" width="121.1" height="20" rx="4" fill="#ffffff" stroke="#c2410c" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="1310" y="287" text-anchor="middle" fill="#c2410c" font-size="10.2" font-weight="700">PG SSL (TCP 5432)</text>
+  <line x1="1067.5" y1="445" x2="1067.5" y2="545" stroke="#a16207" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arrow)"/>
+  <rect x="988.05" y="485" width="158.9" height="20" rx="4" fill="#ffffff" stroke="#a16207" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="1067.5" y="499" text-anchor="middle" fill="#a16207" font-size="10.2" font-weight="700">SMTP STARTTLS (TCP 587)</text>
+  <line x1="1530" y1="430" x2="1530" y2="545" stroke="#b91c1c" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arrow)"/>
+  <rect x="1434.8" y="477.5" width="190.4" height="20" rx="4" fill="#ffffff" stroke="#b91c1c" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="1530" y="491.5" text-anchor="middle" fill="#b91c1c" font-size="10.2" font-weight="700">HTTPS S3 / AES-256 (TCP 443)</text>
+</svg>
