@@ -1,7 +1,7 @@
 # Propuesta Técnica y Económica v1.0 · `SIGMAVITAL (SGA)`
 **Proyecto:** Sistema Gestor de Ambulancias (`SIGMAVITAL - SGA`: Sistema de Gestión Integral de Movilidad Asistencial, Vigilancia y Traslado)  
 **Escenario Asignado:** **Variante B** (`120` usuarios totales, `30` concurrentes pico, `2` sedes: `Base Norte / Sede Central` y `Base Sur`, disponibilidad `>= 99,5 %` mensual, tope año 1 `$70.000.000 COP`)  
-**Elaborado por:** `@MAET211` (Carpeta: `G3-P2-estrada`, Ficha `3413974`) · **Fecha:** `2026-12-01` · **Versión:** `1.0`
+**Elaborado por:** `@MAET211` (Carpeta: `G3-P2-estrada`, Ficha `3413974`) · **Fecha:** `2026-12-01` · **Versión:** `1.0` · **PDF compilado (6 págs., rango 6–12):** [`03-propuesta-tecnica.pdf`](./03-propuesta-tecnica.pdf)
 
 ---
 
@@ -117,8 +117,8 @@ Se conserva exactamente la estructura de equipo de `4` integrantes declarada en 
 El presupuesto detallado con fórmulas vivas, trazabilidad por nodo/componente y flujo a `36` meses reposa en [`02-presupuesto.xlsx`](./02-presupuesto.xlsx) y [`02-presupuesto.md`](./02-presupuesto.md), respaldado por la selección de proveedores en [`01-comparativo-proveedores.md`](./01-comparativo-proveedores.md):
 * **Subtotal Costos Base Año 1 (Categorías 1..5 sin IVA):** **`$44.819.052 COP`** (idéntico al estimado de `P1 A6`: Software/Nube/Serv. `$35.963.600` + Hardware/VPS `$8.855.452`).
 * **Reserva de Contingencia (suma exacta `R1..R5`):** **`$4.300.000 COP`** (`9,59 %` del subtotal base).
-* **Utilidad / Margen comercial (`12 %` sobre el precio: `Costo / (1 - 0,12)`):** `$6.698.053 COP` $\rightarrow$ **Precio de Venta Neto:** `$55.817.105 COP`.
-* **IVA (`19 %` al final):** `$10.605.250 COP` $\rightarrow$ **TOTAL INVERSIÓN CLIENTE AÑO 1 CON IVA (`v1.0`):** **`$66.422.355 COP`** (`CUMPLE` tope `$70.000.000` de Variante B).
+* **Utilidad / Margen comercial (`12 %` sobre el precio: `Costo / (1 - 0,12)`):** `$6.698.053 COP` → **Precio de Venta Neto:** `$55.817.105 COP`.
+* **IVA (`19 %` al final):** `$10.605.250 COP` → **TOTAL INVERSIÓN CLIENTE AÑO 1 CON IVA (`v1.0`):** **`$66.422.355 COP`** (`CUMPLE` tope `$70.000.000` de Variante B).
 * **Forma de pago propuesta (4 hitos):** `30 %` a firma y acta de inicio (Hito 1); `30 %` a aprobación núcleo despacho/estaciones (Hito 2); `25 %` a aprobación QA integral (Hito 3); `15 %` al cierre de puesta en producción y capacitación (Hito 4).
 
 ---

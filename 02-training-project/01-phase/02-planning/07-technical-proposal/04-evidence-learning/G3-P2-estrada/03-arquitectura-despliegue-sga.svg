@@ -45,7 +45,7 @@
     <text x="917" y="262" fill="#1e293b" font-size="10.8">  Comp: SeguridadAcceso, NucleoEmergencias,</text>
     <text x="917" y="282" fill="#1e293b" font-size="10.8">  FlotaPersonal, FacturacionCartera, PQRSeInf.</text>
     <text x="917" y="302" fill="#1e293b" font-size="10.8">- Worker CronJobs (REPS / Mora / Alertas)</text>
-    <text x="917" y="322" fill="#1e293b" font-size="10.8">- Observabilidad: Prometheus (+Grafana/v1.1)</text>
+    <text x="917" y="322" fill="#1e293b" font-size="10.8">- Observabilidad: Prometheus + Grafana v1.0</text>
     <line x1="917" y1="334" x2="1218" y2="334" stroke="#7e22ce" stroke-opacity="0.35" stroke-width="1"/>
     <text x="917" y="350" fill="#1e293b" font-size="10.8">RNF-009: Despacho &lt;= 2 s (30 concurrentes)</text>
     <text x="917" y="370" fill="#1e293b" font-size="10.8">SLA Variante B: Disponibilidad &gt;= 99,5 %</text>
@@ -79,7 +79,7 @@
     <text x="1402" y="597" fill="#1e293b" font-size="10.8">Backblaze B2 S3 (FT-SW-02: 1 TB cifrado)</text>
     <text x="1402" y="617" fill="#1e293b" font-size="10.8">pg_dump diario cifrado AES-256; &gt;= 30 copias</text>
     <text x="1402" y="637" fill="#1e293b" font-size="10.8">+ archivo histórico 5 años REPS/Auditoría.</text>
-    <text x="1402" y="657" fill="#1e293b" font-size="10.8">RPO &lt;= 24 h | RTO &lt;= 4 h (v1.0) / &lt;= 2 h (v1.1)</text>
+    <text x="1402" y="657" fill="#1e293b" font-size="10.8">RPO &lt;= 24 h | RTO &lt;= 4 h (ANS v1.0)</text>
   </g>
   <line x1="300" y1="295" x2="470" y2="295" stroke="#1d4ed8" stroke-width="2" marker-end="url(#arrow)"/>
   <rect x="311.85" y="273" width="146.29999999999998" height="20" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-opacity="0.4" stroke-width="1"/>

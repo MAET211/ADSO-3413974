@@ -3,7 +3,7 @@
 **Competencia:** 220501094 · **RAP:** 593062-02 (Criterio C1)  
 **Aprendiz:** `@MAET211` (Carpeta: `G3-P2-estrada`) · **Ficha:** 3413974 · **Variante:** **B**  
 **Libro de cálculo con fórmulas vivas:** [`01-comparativo-proveedores.xlsx`](./01-comparativo-proveedores.xlsx)  
-**Especificación base comparada (`P1 A2`):** [`FT-HW-01`](../G3-P1-estrada/02-fichas-tecnicas.md), [`FT-SW-02`](../G3-P1-estrada/02-fichas-tecnicas.md) y [`FT-HW-02`](../G3-P1-estrada/02-fichas-tecnicas.md) · **Fecha de consulta pública:** `2026-12-01` · **TRM:** `$4.000 COP/USD`.
+**Especificación base comparada (`P1 A2`):** [`FT-HW-01`](../G3-P1-estrada/02-fichas-tecnicas.md), [`FT-SW-02`](../G3-P1-estrada/02-fichas-tecnicas.md) y [`FT-HW-02`](../G3-P1-estrada/02-fichas-tecnicas.md) · **Fecha de consulta pública:** `2026-12-01` *(enlaces específicos de producto y S.O. verificados al `2026-12-04`)* · **TRM:** `$4.000 COP/USD`.
 
 ---
 
@@ -59,13 +59,13 @@ Todas las alternativas cumplen las especificaciones mínimas neutras de **`FT-HW
 
 | Parámetro Normalizado (`4` equipos) | **Alt. 1 (Recomendada): Lenovo Todo-en-Uno A105 / 24"** | **Alt. 2 (Mejor Descartada): HP All-in-One 24-cr / ProStudio** | **Alt. 3: HP ProOne 240 G10 Empresarial** |
 |---|---|---|---|
-| **Especificación Técnica Real** | AMD Ryzen 5, `16 GB` RAM, `512 GB` SSD, `23,8"` FHD IPS | Intel Core i5 / Ryzen 5, `16 GB` RAM, `512 GB` SSD, `23,8"` FHD | Intel Core i5 13.ª gen / Core Ultra 5, `16 GB`, `512 GB` SSD, `23,8"` FHD |
-| **PVP Unitario Referencia (`con IVA 19 %`)** | `$2.449.000 COP` | `$2.699.900 COP` | `$3.099.900 COP` |
+| **Especificación Técnica Real** | AMD Ryzen 5, `16 GB` LPDDR5, `512 GB` SSD, `23,8"` FHD (`SO: FreeDOS → Ubuntu 24.04 LTS $0`) | Intel Core i5-1334U, `16 GB` RAM, `512 GB` SSD, `23,8"` FHD (`Windows 11 Home` OEM) | Intel Core i5 13.ª gen, `16 GB` RAM, `512 GB` SSD, `23,8"` FHD (`FreeDOS`/`Win11 Pro`) |
+| **PVP Unitario Referencia (`con IVA 19 %`, `2026-12-01`)** | `$2.449.000 COP` *(rango directo `2026-12-04`: `$2.299.000–$2.480.000`)* | `$2.699.900 COP` *(Tienda HP CO `2026-12-04`: `$2.733.256`)* | `$3.099.900 COP` *(Tienda HP CO: `$2.799.900` FreeDOS / `$3.499.900` Win11 Pro)* |
 | **Valor Unitario Base (`sin IVA`)** | **`$2.057.983 COP`** | **`$2.268.824 COP`** | **`$2.604.958 COP`** |
 | **Adquisición `4` Estaciones (`sin IVA`)** | **`$8.231.932 COP`** | **`$9.075.296 COP`** | **`$10.419.832 COP`** |
 | **Endpoint EDR `36` meses (`4 × 3 × $95k`)** | `$1.140.000 COP` | `$1.140.000 COP` | `$1.140.000 COP` |
 | **TCO Total `36` Meses (`COP` sin IVA)** | **`$9.371.932 COP`** | **`$10.215.296 COP`** | **`$11.559.832 COP`** |
-| **Fuente Comercial y Fecha** | [MercadoLibre CO — Lenovo AIO A105 16/512](https://www.mercadolibre.com.co) (`2026-12-01`) | [MercadoLibre CO — HP AIO 24 16/512](https://www.mercadolibre.com.co) (`2026-12-01`) | [MercadoLibre CO — HP ProOne 240 G10 16/512](https://www.mercadolibre.com.co) (`2026-12-01`) |
+| **Fuente Comercial Específica y Fecha** | [TECSI CO — Lenovo A105 16/512](https://www.tecsidecolombia.com/todo-en-uno/379-computador-todo-en-uno-lenovo-a105-24-amd-ryzen-5-40-16-gb-lpddr5-512-gb-ssd-23-8-full-hd-0199276578167.html) · [Tecnoplaza CO — Lenovo A105 FreeDOS](https://tecnoplaza.com.co/products/todo-en-uno-lenovo-a105-ryzen-5-40-16gb-512gb-23-8-fhd-gris) (`2026-12-01` / `2026-12-04`) | [Tienda HP Colombia — 24-cr0352la (`BP2F0LA`)](https://www.hp.com/co-es/shop/todo-en-uno-hp-24-cr0352la-intel-core-i5-16-gb-ram-512-gb-ssd-23-8-fhd-windows-11-home-bp2f0la.html) (`2026-12-01` / `2026-12-04`) | [Tienda HP Colombia — ProOne 240 G10 (`B88BKAT`)](https://www.hp.com/co-es/shop/computadora-de-escritorio-hp-proone-240-g10-b88bkat.html) · [Versión Win11 Pro (`BE5U3AT`)](https://www.hp.com/co-es/shop/computadora-de-escritorio-hp-proone-240-g10-be5u3at.html) (`2026-12-01` / `2026-12-04`) |
 
 ### 2.2 Matriz Ponderada Categoría 2 (`5` Criterios = `100 %`)
 
@@ -78,4 +78,5 @@ Todas las alternativas cumplen las especificaciones mínimas neutras de **`FT-HW
 | **Conectividad Gigabit/Wi-Fi y eficiencia energética** | `15 %` | `9,00` | `1,350` | `8,80` | `1,320` | `9,20` | `1,380` |
 | **TOTAL PONDERADO** | **`100 %`** | | **`9,050`** | | **`8,690`** | | **`8,560`** |
 
-* **Recomendación y justificación de descarte (Categoría 2):** Se recomienda **Lenovo Todo-en-Uno A105 Ryzen 5 16GB/512GB (`9,05/10`)** con ahorro directo de **`$843.364 COP`** frente a la mejor descartada (**HP AIO 24-cr**, puntaje `8,69`) y de **`$2.187.900 COP`** frente a **HP ProOne 240 G10 (`8,56`)**; las alternativas descartadas ofrecen prestaciones similares de pantalla y memoria para navegación web/WebSockets con un costo superior por unidad sin mejorar la latencia operativa del SGA.
+* **Recomendación y justificación de descarte (Categoría 2):** Se recomienda **Lenovo Todo-en-Uno A105 Ryzen 5 16GB/512GB (`9,05/10`)** con ahorro directo de **`$843.364 COP`** frente a la mejor descartada (**HP AIO 24-cr0352la**, puntaje `8,69`) y de **`$2.187.900 COP`** frente a **HP ProOne 240 G10 (`8,56`)**; las alternativas descartadas ofrecen prestaciones similares de pantalla y memoria para navegación web/WebSockets con un costo superior por unidad sin mejorar la latencia operativa del SGA.
+* **Nota de normalización S.O. y verificación comercial (`2026-12-04`):** Los PVP base (`$2.449.000`, `$2.699.900`, `$3.099.900`) tomados al `2026-12-01` mantienen paridad exacta con `P1 A6` y `P2 B2`, situándose dentro del rango verificado en enlaces directos al `2026-12-04` (`Lenovo A105`: `$2.299.000–$2.480.000` en Tecnoplaza/TECSI; `HP 24-cr0352la`: `$2.733.256` en Tienda HP CO; `HP ProOne 240 G10`: `$2.799.900 FreeDOS` / `$3.499.900 Win11 Pro`). Dado que la versión económica del `Lenovo A105` se distribuye de fábrica con FreeDOS (o evaluación), para garantizar `100 %` legalidad con costo **`$0` en SO**, las `4` estaciones de central ejecutan **Ubuntu Desktop 24.04 LTS (`64 bits`, GPL/OSS)** + navegador Chrome HTML5 + Endpoint EDR (`A2 FT-HW-02` Campo 9 y `A4` #7).
